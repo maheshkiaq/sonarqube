@@ -1,0 +1,4 @@
+sonarqube_data/
+sonarqube_extensions/
+sonarqube_logs/
+.scannerwork/
